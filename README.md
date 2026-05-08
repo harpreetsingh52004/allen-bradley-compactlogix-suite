@@ -72,23 +72,6 @@ Both PLCs communicate using **produced/consumed tags over EtherNet/IP** — no M
 
 ---
 
-## Repo contents
-
-```
-.
-├── README.md
-├── studio5000/
-│   ├── LocalPLC.ACD          # Master PLC project
-│   └── remote_plc_ZH.ACD     # Slave PLC project
-├── labs/                     # AUT555 lab PDFs (1–10)
-├── aoi/                      # Exported FIFO / LIFO Add-On Instructions
-├── docs/
-│   ├── network-diagram.md
-│   ├── tag-list.md
-│   └── pid-tuning-notes.md
-└── assets/                   # Screenshots
-```
-
 ---
 
 📫 **Harpreet Singh** — [harpreetsingh.cloud](https://harpreetsingh.cloud) · [GitHub](https://github.com/harpreetsingh52004)
